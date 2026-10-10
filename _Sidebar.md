@@ -13,8 +13,10 @@
 
 - [Building](Building-from-source)
 - [How it works](How-it-works)
-- [Native arm64](Native-arm64)
 - [macOS performance](macOS-performance)
-- [Recompilation](Recompilation)
-- [Recompilation status](Recompilation-status)
 - [Credits](Credits-and-licenses)
+
+**Other repositories**
+
+- [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime)
+- [bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp) ([status](https://github.com/PabloVSouza/bloodborne-recomp/wiki/Recompilation-status))

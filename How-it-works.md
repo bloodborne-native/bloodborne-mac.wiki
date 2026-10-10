@@ -7,7 +7,8 @@ the PS4 system functions the game calls, and translating its graphics to the Mac
 ## CPU: `bbcpu`, an x86-64 → arm64 translator
 
 The game's code has no source, so it is translated block by block into arm64 code while the game
-runs ([`src/cpu/`](cpu)), with an interpreter as a fallback.
+runs ([bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp), `src/cpu/`), with an
+interpreter as a fallback.
 
 - Guest registers live in host registers.
 - CPU flags are only computed where something reads them.
@@ -15,7 +16,7 @@ runs ([`src/cpu/`](cpu)), with an interpreter as a fallback.
 - A fuzzer checks each translation against the interpreter.
 
 This is what lets the game run natively, without Rosetta 2. Details:
-[Native arm64](ARM64-NATIVE).
+[Native arm64](https://github.com/PabloVSouza/bloodborne-recomp/wiki/Native-arm64).
 
 ## System: the PS4 runtime
 
@@ -49,3 +50,11 @@ extensions, the upscalers and the patches) comes from
 a fork, and shadPS4. bloodborne_mac adds the macOS platform layer, the arm64 translator, the macOS
 app and the recompiler. Upstream's README is kept in
 [upstream/README.md](README).
+
+## Three repositories
+
+The app is [bloodborne-mac](https://github.com/PabloVSouza/bloodborne-mac) (the launcher and the
+packaging); the PS4 runtime and the renderer are
+[bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime); the CPU layer and the
+recompiler are [bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp), the portable
+part other platforms can build on.
