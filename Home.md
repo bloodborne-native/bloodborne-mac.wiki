@@ -19,7 +19,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 
 - [Building from source](Building-from-source)
 - [How it works](How-it-works)
-- [macOS performance notes](macOS-performance)
+- [macOS performance notes](https://github.com/PabloVSouza/bloodborne-runtime/wiki/macOS-performance)
 - [Credits and licenses](Credits-and-licenses)
 - The game itself: [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime); the
   translator and the recompiler: [bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp)
