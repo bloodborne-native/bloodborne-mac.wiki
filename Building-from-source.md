@@ -15,20 +15,20 @@
 ## Build
 
 ```bash
-git clone --recursive https://github.com/PabloVSouza/bloodborne-mac.git
+git clone --recursive https://github.com/bloodborne-native/bloodborne-mac.git
 cd bloodborne-mac
 bash runtime/build.sh                          # the game; the first run also builds runtime/deps/
 bash packaging/macos.sh                        # Bloodborne.app and its DMG in dist/
 ```
 
-`runtime/` is [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime), with
-[bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp) inside it as
+`runtime/` is [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime), with
+[bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) inside it as
 `runtime/recomp/`. To run the game without the app:
 `BB_GAME_DIR=/path/to/your/game bash runtime/run.sh` (the runtime's
-[building guide](https://github.com/PabloVSouza/bloodborne-runtime/blob/main/docs/guide/building.md)
+[building guide](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/guide/building.md)
 lists the environment variables and developer tools).
 
-The launcher lives in [`launcher/app`](https://github.com/PabloVSouza/bloodborne-mac/tree/main/launcher/app):
+The launcher lives in [`launcher/app`](https://github.com/bloodborne-native/bloodborne-mac/tree/main/launcher/app):
 `npm run dev` previews it in a browser with sample data, `npm run tauri dev` runs it against
 `runtime/`.
 

@@ -2,7 +2,7 @@
 
 A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable. It is built on [bbport](https://github.com/deadinside28/bloodborne_pc) by deadinside28, the Linux port it started from, and on [shadPS4](https://github.com/shadps4-emu/shadPS4); see [Credits and licenses](Credits-and-licenses).
 
-**In progress:** a recompiler that turns the game's code, from your own copy, into native code. Every function is generated and the game runs on them; the work now is speed. See [bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp) and its [status page](https://github.com/PabloVSouza/bloodborne-recomp/wiki/Recompilation-status).
+**In progress:** a recompiler that turns the game's code, from your own copy, into native code. Every function is generated and the game runs on them; the work now is speed. See [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) and its [status page](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation-status).
 
 **You need your own decrypted Bloodborne dump with update 1.09. No game files are included.**
 
@@ -19,11 +19,11 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 
 - [Building from source](Building-from-source)
 - [How it works](How-it-works)
-- [macOS performance notes](https://github.com/PabloVSouza/bloodborne-runtime/wiki/macOS-performance)
+- [macOS performance notes](https://github.com/bloodborne-native/bloodborne-runtime/wiki/macOS-performance)
 - [Credits and licenses](Credits-and-licenses)
-- The game itself: [bloodborne-runtime](https://github.com/PabloVSouza/bloodborne-runtime); the
-  translator and the recompiler: [bloodborne-recomp](https://github.com/PabloVSouza/bloodborne-recomp)
-  ([native arm64](https://github.com/PabloVSouza/bloodborne-recomp/wiki/Native-arm64),
-  [recompilation](https://github.com/PabloVSouza/bloodborne-recomp/wiki/Recompilation))
+- The game itself: [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime); the
+  translator and the recompiler: [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp)
+  ([native arm64](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Native-arm64),
+  [recompilation](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation))
 
-Project: [PabloVSouza/bloodborne-mac](https://github.com/PabloVSouza/bloodborne-mac) · [Latest release](https://github.com/PabloVSouza/bloodborne-mac/releases/latest) · [Report an issue](https://github.com/PabloVSouza/bloodborne-mac/issues)
+Project: [bloodborne-native/bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) · [Latest release](https://github.com/bloodborne-native/bloodborne-mac/releases/latest) · [Report an issue](https://github.com/bloodborne-native/bloodborne-mac/issues)
