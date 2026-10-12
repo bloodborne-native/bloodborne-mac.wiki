@@ -5,6 +5,7 @@
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
+- [Launcher during gameplay](Launcher-lifecycle)
 - [Saves](Saves) (development launcher)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
