@@ -38,7 +38,8 @@ On top of the game's own rendering, the port adds:
 ## The app
 
 `Bloodborne.app` contains the game program, its libraries, a bundled Python and bash for the
-start-up scripts, and the launcher ([`launcher/app`](app), Tauri with React). The
+start-up scripts, and the launcher ([bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher),
+the `launcher/app/` submodule, Tauri with React). The
 launcher writes the settings and starts `run.sh`. `run.sh` checks the game folder, prepares
 patches and mods, and starts the game.
 
@@ -51,10 +52,22 @@ a fork, and shadPS4. bloodborne_mac adds the macOS platform layer, the arm64 tra
 app and the recompiler. Upstream's README is kept in
 [upstream/README.md](README).
 
-## Three repositories
+## Four repositories
 
-The app is [bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) (the launcher and the
-packaging); the PS4 runtime and the renderer are
-[bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime); the CPU layer and the
-recompiler are [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp), the portable
-part other platforms can build on.
+- **The app** (this repository): macOS packaging, releases and player guides. It puts the
+  launcher and runtime into `Bloodborne.app` with its own bash, Python and libraries.
+- **The launcher** ([bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher),
+  in `launcher/app/`): Tauri and React; settings, saves, mods and patches, and starting the game.
+  It is an independent submodule. macOS integration works today; Windows and Linux are planned.
+- **The runtime** ([bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime), in
+  `runtime/`): loads the game's executable, provides the PS4 system libraries it calls, and draws
+  its graphics through Vulkan (MoltenVK on macOS) with a renderer derived from shadPS4. Built on
+  [bbport](https://github.com/deadinside28/bloodborne_pc).
+- **The CPU layer** ([bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp), in
+  `runtime/recomp/`): runs the game's x86-64 code on Apple Silicon, translated to arm64 as it runs,
+  and the recompiler that turns it into native code ahead of time from your own copy.
+
+Their own docs go into each one:
+[runtime](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/guide/how-it-works.md),
+[translator](https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/ARM64_NATIVE.md),
+[recompilation](https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/RECOMPILATION.md).

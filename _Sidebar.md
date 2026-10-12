@@ -20,5 +20,6 @@
 
 **Other repositories**
 
+- [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher)
 - [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime) ([wiki](https://github.com/bloodborne-native/bloodborne-runtime/wiki))
 - [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) ([status](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation-status))
