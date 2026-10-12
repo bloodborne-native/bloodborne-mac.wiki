@@ -5,6 +5,7 @@
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
+- [Saves](Saves) (development launcher)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
 - [Troubleshooting](Troubleshooting)
@@ -13,6 +14,7 @@
 
 - [Building](Building-from-source)
 - [How it works](How-it-works)
+- [Save manager roadmap](Save-manager)
 - [macOS performance](https://github.com/bloodborne-native/bloodborne-runtime/wiki/macOS-performance)
 - [Credits](Credits-and-licenses)
 

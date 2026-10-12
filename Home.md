@@ -11,6 +11,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
+- [Saves](Saves) (development launcher)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
 - [Troubleshooting](Troubleshooting)
@@ -19,6 +20,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 
 - [Building from source](Building-from-source)
 - [How it works](How-it-works)
+- [Save manager roadmap](Save-manager)
 - [macOS performance notes](https://github.com/bloodborne-native/bloodborne-runtime/wiki/macOS-performance)
 - [Credits and licenses](Credits-and-licenses)
 - The game itself: [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime); the
