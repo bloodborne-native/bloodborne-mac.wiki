@@ -51,3 +51,7 @@ By Kyo, Lance McDonald, auser1337, illusion, emoose and other community members
 
 This project is not affiliated with shadPS4, Sony Interactive Entertainment, FromSoftware or AMD.
 *Bloodborne* is a trademark of Sony Interactive Entertainment. No game files are included.
+
+## Launcher database adapter
+
+The Drizzle/Tauri SQL adapter is adapted from [leari-mail/leari at 5876482](https://github.com/leari-mail/leari/tree/5876482) by Pablo Souza (MIT). Its shared-database and service architecture informed the profile manager. The original notice and attribution are retained in [bloodborne-launcher’s credits](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/CREDITS.md).
