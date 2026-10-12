@@ -55,3 +55,7 @@ This project is not affiliated with shadPS4, Sony Interactive Entertainment, Fro
 ## Launcher database adapter
 
 The Drizzle/Tauri SQL adapter is adapted from [leari-mail/leari at 5876482](https://github.com/leari-mail/leari/tree/5876482) by Pablo Souza (MIT). Its shared-database and service architecture informed the profile manager. The original notice and attribution are retained in [bloodborne-launcher’s credits](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/CREDITS.md).
+
+The launcher’s shared Dialog and AlertDialog components were generated with shadcn CLI 4.21.4
+from the base-nova registry ([shadcn-ui/ui, base-component reference 30a58d4](https://github.com/shadcn-ui/ui/tree/30a58d4498f270af1c1e981a7d78a15cf5740841/apps/v4/registry/bases/base/ui)).
+The launcher retains the upstream MIT notice in `docs/licenses/shadcn-ui-MIT.txt`.
