@@ -71,3 +71,6 @@ Without a controller, the keyboard can be used; its keys can be remapped on the 
 The launcher in 0.6.0 checks stable app releases on GitHub and shows a dismissible banner
 when a newer version is available. Advanced includes automatic checks and **Check now**;
 downloads and installation remain manual. See [Updates](Updates).
+
+On development main, **Advanced → Launcher → Trophy notifications** enables the
+macOS trophy overlay. It defaults off while overhead checks remain open.
