@@ -29,3 +29,6 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
   [recompilation](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation))
 
 Project: [bloodborne-native/bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) · [Latest release](https://github.com/bloodborne-native/bloodborne-mac/releases/latest) · [Report an issue](https://github.com/bloodborne-native/bloodborne-mac/issues)
+
+The development launcher includes [new-version notifications](Updates) based on this app’s
+stable GitHub releases. This feature is not in v0.5.1.
