@@ -197,3 +197,10 @@ real trophy. Runtime [tracking documentation](https://github.com/bloodborne-nati
 records the protocol and game-check measurements. Names/icons, character parsing and editing
 remain future work. Game-derived files and analysis are never committed. Tests never write the
 player's save or settings.
+
+## Notification overlay
+
+A runtime-started React/Tauri helper maintained in the launcher repository is proposed in
+[the overlay design](https://github.com/bloodborne-native/bloodborne-launcher/wiki/Overlay).
+Fullscreen, focus and overhead remain untested. The prototype precedes live notifications;
+N4 remains paused.
