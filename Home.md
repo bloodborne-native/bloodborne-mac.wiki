@@ -11,7 +11,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
-- [Saves](Saves) (development launcher)
+- [Saves](Saves) (0.6.0)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
 - [Troubleshooting](Troubleshooting)
@@ -30,8 +30,8 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 
 Project: [bloodborne-native/bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) · [Latest release](https://github.com/bloodborne-native/bloodborne-mac/releases/latest) · [Report an issue](https://github.com/bloodborne-native/bloodborne-mac/issues)
 
-The development launcher includes [new-version notifications](Updates) based on this app’s
-stable GitHub releases. This feature is not in v0.5.1.
+The launcher in 0.6.0 includes [new-version notifications](Updates) based on this app’s
+stable GitHub releases. This feature is included in 0.6.0.
 
 ## Pre-release stability check (2026-10-13)
 
