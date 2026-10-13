@@ -202,5 +202,6 @@ player's save or settings.
 
 A runtime-started React/Tauri helper maintained in the launcher repository is proposed in
 [the overlay design](https://github.com/bloodborne-native/bloodborne-launcher/wiki/Overlay).
-Fullscreen, focus and overhead remain untested. The prototype precedes live notifications;
+The opt-in synthetic prototype was visually accepted in windowed and fullscreen tests on
+this Mac. Runtime delivery, production geometry and matched overhead gates remain open;
 N4 remains paused.
