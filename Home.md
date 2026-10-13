@@ -32,3 +32,15 @@ Project: [bloodborne-native/bloodborne-mac](https://github.com/bloodborne-native
 
 The development launcher includes [new-version notifications](Updates) based on this app’s
 stable GitHub releases. This feature is not in v0.5.1.
+
+## Pre-release stability check (2026-10-13)
+
+Five further isolated openings and two self-contained downloaded-package openings passed, all
+observed as successful. An empty project-cache opening passed too. Packaged copied-save
+gameplay passed a 90-second hold at 47.3 FPS and 22.9 ms p90, without faults/assertions.
+[Runtime stability](https://github.com/bloodborne-native/bloodborne-runtime/wiki/Stability)
+records the excluded mixed-driver trial and remaining test limits. No new release was tagged.
+
+App versions follow our own release scope and compatibility, independently of bbport. Upstream
+versions remain compatibility/merge-history notes; our major versions can reflect our own
+compatibility changes or product milestones. See [Building from source](Building-from-source).
