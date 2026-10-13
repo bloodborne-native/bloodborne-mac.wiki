@@ -44,3 +44,6 @@ records the excluded mixed-driver trial and remaining test limits. No new releas
 App versions follow our own release scope and compatibility, independently of bbport. Upstream
 versions remain compatibility/merge-history notes; our major versions can reflect our own
 compatibility changes or product milestones. See [Building from source](Building-from-source).
+
+[App 0.6.0](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.6.0) is published with the new launcher, profiles/saves, changelog notices
+and accepted runtime fixes. Release CI passed; its Apple Silicon DMG is available.
