@@ -1,5 +1,20 @@
 # Bloodborne for macOS
 
+> [!IMPORTANT]
+> **This is an experimental project. Expect bugs and regressions.**
+>
+> We are developing our own CPU recompiler and native renderer, with many approaches and changes
+> that diverge from the original bbport. These experiments can make this project less stable than
+> other Bloodborne projects. Crashes, loading hangs and graphical corruption—including vertex
+> explosions after playing for a while—are known risks during development.
+>
+> **Our goal is to make Bloodborne run natively**, with native CPU execution and a shared renderer
+> for Vulkan and Metal. This is an independent development effort beyond porting bbport to macOS.
+>
+> For the dedicated macOS port of bbport, see **[bmy/bbport-mac](https://github.com/bmy/bbport-mac)**.
+> It is a separate project and also describes itself as experimental. Please report problems with
+> bloodborne-native [here](https://github.com/bloodborne-native/bloodborne-mac/issues).
+
 A native Apple Silicon port of Bloodborne, with a launcher and in-game settings menu. The project is experimental and playable. It is built on [bbport](https://github.com/deadinside28/bloodborne_pc) by deadinside28, the Linux port it started from, and on [shadPS4](https://github.com/shadps4-emu/shadPS4); see [Credits and licenses](Credits-and-licenses).
 
 **In progress:** a recompiler that turns the game's code, from your own copy, into native code. Every function is generated and the game runs on them; the work now is speed. See [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) and its [status page](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation-status).
