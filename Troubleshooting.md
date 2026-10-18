@@ -27,7 +27,7 @@ Please do not report problems with this port to shadPS4 or to the upstream proje
 
 ## Known issues
 
-- **Opening video:** 0.6.0 includes repairs for the identified shared-state, clock and video
+- **Opening video:** 0.6.0 and later include repairs for the identified shared-state, clock and video
   queue races. Seven accepted pre-release opening trials completed and were observed as
   successful. Rare sampler/GPU assertions and movie shutdown faults seen in earlier development
   runs remain on the watch list; the short checks do not prove they are eliminated. See
@@ -35,8 +35,12 @@ Please do not report problems with this port to shadPS4 or to the upstream proje
 
 - **Yharnam:** the sky behind some gates can be black, with streaks, and some objects pop in.
   Being looked into.
-- **Switching FSR on and off while playing with character motion vectors on** can crash the GPU
-  ("Invalid Resource"). It does not happen with them off, the default.
+- **GPU crash with character motion vectors on.** The game can stop with "Lost VkDevice ...
+  Invalid Resource" (reported as `VK_ERROR_OUT_OF_DEVICE_MEMORY`, but memory is not the
+  problem). It happened during a boss fight without changing any setting, and switching FSR
+  on and off while motion vectors are on also triggers it. Motion vectors make the image much
+  sharper for a small frame-rate cost, so fixing this is a priority; until then, turn them off
+  (Graphics → motion vectors) if the game crashes.
 - Two of the game's pipelines fail to compile in MoltenVK; their draws are skipped.
 - *The Old Hunters*: the Game of the Year editions include it. Since 0.5, add-on packages can be
   loaded from `user/addcont/` (as in bbport); this is not tested on macOS yet.
@@ -50,12 +54,12 @@ To reset the settings, quit the launcher and delete `bbport.ini` and `launcher.j
 
 ## Stretched geometry after visiting several areas
 
-Stretched scenery (vertex explosion) and missing objects have been reported in Central Yharnam
-after area transitions, including the nearby house and areas loading more enemies. Restarting
-the game restores the scene, but the cause is still under investigation. Disabling the draw
-pipeline or copy hoisting, and using GPU-completion locking, did not prevent the reproduced
-problem. A temporary FaceGen-disable patch also did not prevent the reported corruption
-in an isolated comparison. No permanent fix is available yet.
+Fixed in 0.7.0. Before it, stretched scenery (vertex explosion) and missing walls or objects
+appeared after visiting a few areas, until the game was restarted. MoltenVK drew game data
+stored past 4 GB in the GPU's view of the game's memory wrongly; that part of memory is now
+given to the GPU as a separate buffer. If you still see it on 0.7.0 or later, please report
+it with the area and what you did before. `BB_POOL_SPLIT=0` (Advanced → extra environment
+variables) turns the fix off, for comparisons only.
 
-Development evidence and diagnostic limits are recorded in the runtime
+The investigation is recorded in the runtime
 [stability notes](https://github.com/bloodborne-native/bloodborne-runtime/wiki/Stability).

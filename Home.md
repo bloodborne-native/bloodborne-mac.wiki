@@ -26,7 +26,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
-- [Saves](Saves) (0.6.0)
+- [Saves](Saves)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
 - [Troubleshooting](Troubleshooting)
@@ -46,8 +46,8 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 
 Project: [bloodborne-native/bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) · [Latest release](https://github.com/bloodborne-native/bloodborne-mac/releases/latest) · [Report an issue](https://github.com/bloodborne-native/bloodborne-mac/issues)
 
-The launcher in 0.6.0 includes [new-version notifications](Updates) based on this app’s
-stable GitHub releases. This feature is included in 0.6.0.
+The launcher includes [new-version notifications](Updates) based on this app’s stable
+GitHub releases (since 0.6.0).
 
 ## Pre-release stability check (2026-10-13)
 
@@ -61,5 +61,7 @@ App versions follow our own release scope and compatibility, independently of bb
 versions remain compatibility/merge-history notes; our major versions can reflect our own
 compatibility changes or product milestones. See [Building from source](Building-from-source).
 
-[App 0.6.0](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.6.0) is published with the new launcher, profiles/saves, changelog notices
-and accepted runtime fixes. Release CI passed; its Apple Silicon DMG is available.
+[App 0.7.0](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.7.0) fixes the stretched
+geometry (vertex explosions) and missing walls after playing for a while, and adds local trophy
+tracking to the launcher. [App 0.6.0](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.6.0)
+introduced the launcher, profiles/saves and changelog notices.
