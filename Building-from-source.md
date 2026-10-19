@@ -28,7 +28,7 @@ bash packaging/macos.sh                        # Bloodborne.app and its DMG in d
 [building guide](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/guide/building.md)
 lists the environment variables and developer tools).
 
-The launcher lives in [`launcher/app`](https://github.com/bloodborne-native/bloodborne-mac/tree/main/launcher/app):
+The launcher lives in [`launcher`](https://github.com/bloodborne-native/bloodborne-mac/tree/main/launcher):
 `npm run dev` previews it in a browser with sample data, `npm run tauri dev` runs it against
 `runtime/`.
 

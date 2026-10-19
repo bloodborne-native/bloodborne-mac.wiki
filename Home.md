@@ -38,7 +38,7 @@ A native Apple Silicon port of Bloodborne, with a launcher and in-game settings 
 - [Save manager roadmap](Save-manager)
 - [macOS performance notes](https://github.com/bloodborne-native/bloodborne-runtime/wiki/macOS-performance)
 - [Credits and licenses](Credits-and-licenses)
-- Launcher source: [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher), included in the macOS app as `launcher/app/`.
+- Launcher source: [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher), included in the macOS app as `launcher/`.
 - The game itself: [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime); the
   translator and the recompiler: [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp)
   ([native arm64](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Native-arm64),

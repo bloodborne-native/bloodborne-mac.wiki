@@ -39,7 +39,7 @@ On top of the game's own rendering, the port adds:
 
 `Bloodborne.app` contains the game program, its libraries, a bundled Python and bash for the
 start-up scripts, and the launcher ([bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher),
-the `launcher/app/` submodule, Tauri with React). The
+the `launcher/` submodule, Tauri with React). The
 launcher writes the settings and starts `run.sh`. `run.sh` checks the game folder, prepares
 patches and mods, and starts the game.
 
@@ -57,7 +57,7 @@ app and the recompiler. Upstream's README is kept in
 - **The app** (this repository): macOS packaging, releases and player guides. It puts the
   launcher and runtime into `Bloodborne.app` with its own bash, Python and libraries.
 - **The launcher** ([bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher),
-  in `launcher/app/`): Tauri and React; settings, saves, mods and patches, and starting the game.
+  in `launcher/`): Tauri and React; settings, saves, mods and patches, and starting the game.
   It is an independent submodule. macOS integration works today; Windows and Linux are planned.
 - **The runtime** ([bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime), in
   `runtime/`): loads the game's executable, provides the PS4 system libraries it calls, and draws
