@@ -2,6 +2,8 @@
 
 ## Mods
 
+![The launcher's mods tab](https://github.com/bloodborne-native/bloodborne-mac/raw/main/docs/screenshots/launcher-mods.png)
+
 Mods are loose game files that replace the game's own: textures, models, parameters, menus,
 sounds and fonts. The game folder is never changed. At start, the port builds a merged view of
 the game with the enabled mods on top.
@@ -50,10 +52,12 @@ a mod should replace files but reports `0 game files replaced`, check the folder
 
 ## Patches
 
-Patches change the game's code, for example to unlock the frame rate or skip the intro videos.
+Patches change the game's code, for example to skip the intro videos or turn on screen-space
+reflections. (The frame rate and most effects are not patches any more: they change while you
+play, see [Settings](Settings#what-applies-at-once).)
 
-- **Built-in patches** (community patches in `patches/Bloodborne.xml`) are set from the
-  launcher's **Game** tab and the in-game menu.
+- **Built-in patches** (the community's patches in the runtime's `patches/Bloodborne.xml`) are
+  set from the launcher's Graphics and Game tabs and the in-game menu.
 - **Third-party patches:** put XML patch files in the shadPS4/GoldHEN format into the patches
   folder (**Patches** tab → folder button), then turn each patch on or off in the list.
 

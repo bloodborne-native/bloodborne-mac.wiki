@@ -5,25 +5,28 @@
 - [Installation](Installation)
 - [Game files](Game-files)
 - [Settings](Settings)
-- [New-version notifications](Updates)
-- [0.7.0 release notes](Release-0.7.0)
-- [0.6.0 release notes](Release-0.6.0)
-- [Launcher during gameplay](Launcher-lifecycle)
-- [Saves](Saves)
+- [Profiles and saves](Profiles-and-saves)
 - [Mods and patches](Mods-and-patches)
 - [Performance](Performance)
 - [Troubleshooting](Troubleshooting)
+- [Updates](Updates)
+
+**Releases**
+
+- [0.7.0](Release-0.7.0)
+- [0.6.0](Release-0.6.0)
 
 **Developing**
 
-- [Building](Building-from-source)
-- [How it works](How-it-works)
-- [Save manager roadmap](Save-manager)
-- [macOS performance](https://github.com/bloodborne-native/bloodborne-runtime/wiki/macOS-performance)
-- [Credits](Credits-and-licenses)
+- [Architecture](Architecture)
+- [Building and releasing](Building-and-releasing)
+- [Status and where to continue](Status)
+- [Roadmap](Roadmap)
+- [Credits and licenses](Credits-and-licenses)
 
-**Other repositories**
+**Repositories**
 
-- [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher) ([wiki](https://github.com/bloodborne-native/bloodborne-launcher/wiki))
+- [bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) ([wiki](https://github.com/bloodborne-native/bloodborne-mac/wiki))
 - [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime) ([wiki](https://github.com/bloodborne-native/bloodborne-runtime/wiki))
-- [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) ([status](https://github.com/bloodborne-native/bloodborne-recomp/wiki/Recompilation-status))
+- [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) ([wiki](https://github.com/bloodborne-native/bloodborne-recomp/wiki))
+- [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher) ([wiki](https://github.com/bloodborne-native/bloodborne-launcher/wiki))

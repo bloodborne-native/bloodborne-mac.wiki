@@ -1,14 +1,15 @@
 # Credits and licenses
 
-bloodborne_mac is licensed under the **GNU GPL v2 or later** ([LICENSE](LICENSE)), like the
+This project is licensed under the **GNU GPL v2 or later** ([LICENSE](https://github.com/bloodborne-native/bloodborne-mac/tree/main/LICENSE)), like the
 project it is based on.
 
 ## Based on
 
 - [**deadinside28/bloodborne_pc**](https://github.com/deadinside28/bloodborne_pc) (bbport) by
   deadinside28: the native Linux port this project started from as a fork, and a separate
-  repository since October 2026. Its releases are merged here as they come out (now **0.51**), with
-  their history; the merge commits name each one. It provides the loader, the PS4 runtime, the
+  repository since October 2026. Its releases up to **0.51** are merged with their history, and parts
+  of 0.6 are ported by hand (the runtime's [Upstream](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/UPSTREAM.md)
+  page says what came from where). It provides the loader, the PS4 runtime, the
   renderer extensions, the upscalers, the game-specific fixes and the original launcher. Code
   taken from it keeps its authorship in the git history.
 - [**shadPS4**](https://github.com/shadps4-emu/shadPS4): the video core and shader recompiler
@@ -18,10 +19,20 @@ project it is based on.
 
 ## From other forks
 
-Changes taken from other ports of bbport, with thanks:
+Changes taken from other ports of bbport, with thanks (details and commits in the runtime's
+[credits](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/CREDITS.md)):
+
+- [**Wooloomooloo2/bloodborne_mac_port**](https://github.com/Wooloomooloo2/bloodborne_mac_port)
+  and [**Huax-1839/bloodborne-macos**](https://github.com/Huax-1839/bloodborne-macos): the Metal
+  renderer's shader compiler, pipeline cache, command layer and frame encoder.
+- [**Supermedo/bloodborne_pc**](https://github.com/Supermedo/bloodborne_pc): trophy event
+  persistence and robustness fixes.
+- [**MaSieS4Fun/ARM_bloodborne_pc**](https://github.com/MaSieS4Fun/ARM_bloodborne_pc) and
+  [**ducvd89/Bloodborne-Android**](https://github.com/ducvd89/Bloodborne-Android): the portable
+  shader-resource walker for arm64.
 
 - [**bmy/bbport-mac**](https://github.com/bmy/bbport-mac) (Rosetta 2 port of bbport to macOS):
-  - the Retina-resolution window (`BB_RETINA`);
+  - the Retina-resolution window (bloodborne-runtime's `gpu/shim/window.cpp`, `BB_RETINA`);
   - the texture cache hashing whole images when checking a possibly changed one (the item
     picture on the loading screen).
 
@@ -45,16 +56,16 @@ Changes taken from other ports of bbport, with thanks:
 ## Game patches
 
 By Kyo, Lance McDonald, auser1337, illusion, emoose and other community members
-(`patches/Bloodborne.xml`).
+(bloodborne-runtime's `patches/Bloodborne.xml`).
 
 ## Disclaimer
 
 This project is not affiliated with shadPS4, Sony Interactive Entertainment, FromSoftware or AMD.
 *Bloodborne* is a trademark of Sony Interactive Entertainment. No game files are included.
 
-## Launcher database adapter
+## Launcher profile database
 
-The Drizzle/Tauri SQL adapter is adapted from [leari-mail/leari at 5876482](https://github.com/leari-mail/leari/tree/5876482) by Pablo Souza (MIT). Its shared-database and service architecture informed the profile manager. The original notice and attribution are retained in [bloodborne-launcher’s credits](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/CREDITS.md).
+The independent launcher adapts the Drizzle/Tauri SQL adapter from [leari-mail/leari at 5876482](https://github.com/leari-mail/leari/tree/5876482), by Pablo Souza (MIT). The original notice and detailed credits are retained in [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/CREDITS.md).
 
 The launcher’s shared Dialog and AlertDialog components were generated with shadcn CLI 4.21.4
 from the base-nova registry ([shadcn-ui/ui, base-component reference 30a58d4](https://github.com/shadcn-ui/ui/tree/30a58d4498f270af1c1e981a7d78a15cf5740841/apps/v4/registry/bases/base/ui)).
