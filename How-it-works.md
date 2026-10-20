@@ -27,7 +27,9 @@ game uses: memory, threads, files, audio, controllers and saves.
 
 The renderer, derived from [shadPS4](https://github.com/shadps4-emu/shadPS4), translates the PS4
 GPU's commands and shaders to Vulkan. [MoltenVK](https://github.com/KhronosGroup/MoltenVK) runs
-that Vulkan on Metal.
+that Vulkan on Metal. Development main also has an experimental native Metal renderer (the
+launcher's Advanced → Renderer): the same renderer, with its commands, shaders and pipelines
+encoded in Metal directly instead of through MoltenVK.
 
 On top of the game's own rendering, the port adds:
 
@@ -61,7 +63,8 @@ app and the recompiler. Upstream's README is kept in
   It is an independent submodule. macOS integration works today; Windows and Linux are planned.
 - **The runtime** ([bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime), in
   `runtime/`): loads the game's executable, provides the PS4 system libraries it calls, and draws
-  its graphics through Vulkan (MoltenVK on macOS) with a renderer derived from shadPS4. Built on
+  its graphics through Vulkan (MoltenVK on macOS; development main also has an experimental
+  Metal renderer) with a renderer derived from shadPS4. Built on
   [bbport](https://github.com/deadinside28/bloodborne_pc).
 - **The CPU layer** ([bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp), in
   `runtime/recomp/`): runs the game's x86-64 code on Apple Silicon, translated to arm64 as it runs,
