@@ -17,7 +17,7 @@
 7. [Troubleshooting](Troubleshooting): common problems, known issues, what was fixed.
 8. [Updates](Updates)
 
-[Release notes](https://github.com/bloodborne-native/bloodborne-mac/tree/main/docs/releases) · [0.8.2](Release-0.8.2)
+[Release notes](https://github.com/bloodborne-native/bloodborne-mac/tree/main/docs/releases) · [0.8.3](Release-0.8.3)
 
 ## Developing
 
