@@ -6,7 +6,7 @@ runs.
 
 ## The launcher
 
-![The launcher's graphics tab](https://github.com/bloodborne-native/bloodborne-mac/raw/main/docs/screenshots/launcher-graphics.png)
+![The launcher's graphics tab](https://raw.githubusercontent.com/bloodborne-native/bloodborne-mac/main/docs/screenshots/launcher-graphics.png)
 
 | Tab | What it has |
 |---|---|
@@ -21,7 +21,7 @@ runs.
 
 ## The in-game menu
 
-![The in-game settings menu](https://github.com/bloodborne-native/bloodborne-mac/raw/main/docs/screenshots/game-menu.jpg)
+![The in-game settings menu](https://raw.githubusercontent.com/bloodborne-native/bloodborne-mac/main/docs/screenshots/game-menu.jpg)
 
 Press **F1** on the keyboard, or **L3 + R3** on a controller. The menu has the launcher's
 Graphics, Game and Advanced tabs. **L1/R1** switch tabs and **Circle** closes it. Most settings
@@ -60,7 +60,8 @@ Advanced options apply at the next start.
 - **Renderer** (Advanced → Performance): **Metal**, the default, draws with Apple's Metal directly
   and is about 25–30% faster than MoltenVK at native 1080p on an M3 Pro (about 39 against 31 FPS
   in the same place). MoltenVK stays available while Metal is new; switch to it if anything looks
-  wrong, and report it.
+  wrong, and report it. Native Metal does not load the Vulkan driver; selecting MoltenVK loads it
+  for that run.
 
 See [Performance](Performance).
 
