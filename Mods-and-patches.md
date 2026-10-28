@@ -2,7 +2,7 @@
 
 ## Mods
 
-![The launcher's mods tab](https://github.com/bloodborne-native/bloodborne-mac/raw/main/docs/screenshots/launcher-mods.png)
+![The launcher's mods tab](https://raw.githubusercontent.com/bloodborne-native/bloodborne-mac/main/docs/screenshots/launcher-mods.png)
 
 Mods are loose game files that replace the game's own: textures, models, parameters, menus,
 sounds and fonts. The game folder is never changed. At start, the port builds a merged view of
