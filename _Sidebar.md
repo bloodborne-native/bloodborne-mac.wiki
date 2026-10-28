@@ -24,6 +24,7 @@
 
 **Releases**
 
+- [0.9.1](Release-0.9.1)
 - [0.9.0](Release-0.9.0)
 - [0.9.0 rc.2](Release-0.9.0-rc.2)
 - [0.9.0 rc.1](Release-0.9.0-rc.1)
