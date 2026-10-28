@@ -5,6 +5,12 @@
 > bbport and can be less stable. For the dedicated macOS port of bbport, see
 > [bmy/bbport-mac](https://github.com/bmy/bbport-mac).
 
+## Where things stand
+
+- [Status](Status): what is released and on main, every milestone's progress, what is being
+  worked on now and what comes next.
+- [Roadmap](Roadmap): the plan in order (now, next, later), and what is done.
+
 ## Playing
 
 1. [Installation](Installation): download, first start, where your data lives.
@@ -17,14 +23,12 @@
 7. [Troubleshooting](Troubleshooting): common problems, known issues, what was fixed.
 8. [Updates](Updates)
 
-[Release notes](https://github.com/bloodborne-native/bloodborne-mac/tree/main/docs/releases) · [0.9.0 RC 2](Release-0.9.0-rc.2) · [0.9.0 RC 1](Release-0.9.0-rc.1)
+[Release notes](https://github.com/bloodborne-native/bloodborne-mac/tree/main/docs/releases)
 
 ## Developing
 
 - [Architecture](Architecture): the four repositories, the app, a launch, where it is going.
 - [Building and releasing](Building-and-releasing)
-- [Status and where to continue](Status)
-- [Roadmap](Roadmap): the plan as a checklist.
 - Each part's own docs: [runtime](https://github.com/bloodborne-native/bloodborne-runtime/tree/main/docs),
   [recompiler](https://github.com/bloodborne-native/bloodborne-recomp/tree/main/docs),
   [launcher](https://github.com/bloodborne-native/bloodborne-launcher/tree/main/docs).

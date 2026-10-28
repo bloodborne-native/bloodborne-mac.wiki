@@ -11,24 +11,27 @@
 - [Troubleshooting](Troubleshooting)
 - [Updates](Updates)
 
+**Project**
+
+- [Status](Status)
+- [Roadmap](Roadmap)
+
+**Developing**
+
+- [Architecture](Architecture)
+- [Building and releasing](Building-and-releasing)
+- [Credits and licenses](Credits-and-licenses)
+
 **Releases**
 
-- [0.9.0 RC 2](Release-0.9.0-rc.2)
-- [0.9.0 RC 1](Release-0.9.0-rc.1)
+- [0.9.0 rc.2](Release-0.9.0-rc.2)
+- [0.9.0 rc.1](Release-0.9.0-rc.1)
 - [0.8.3](Release-0.8.3)
 - [0.8.2](Release-0.8.2)
 - [0.8.1](Release-0.8.1)
 - [0.8.0](Release-0.8.0)
 - [0.7.0](Release-0.7.0)
 - [0.6.0](Release-0.6.0)
-
-**Developing**
-
-- [Architecture](Architecture)
-- [Building and releasing](Building-and-releasing)
-- [Status and where to continue](Status)
-- [Roadmap](Roadmap)
-- [Credits and licenses](Credits-and-licenses)
 
 **Repositories**
 
