@@ -29,7 +29,7 @@
 
 ## Developing
 
-- [Architecture](Architecture): the four repositories, the app, a launch, where it is going.
+- [Architecture](Architecture): the five repositories, the app, a launch, where it is going.
 - [Building and releasing](Building-and-releasing)
 - Each part's own docs: [runtime](https://github.com/bloodborne-native/bloodborne-runtime/tree/main/docs),
   [recompiler](https://github.com/bloodborne-native/bloodborne-recomp/tree/main/docs),
