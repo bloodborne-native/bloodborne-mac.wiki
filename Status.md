@@ -1,14 +1,15 @@
 # Status
 
 Where the whole project stands: what is released, what is on main, what is being worked on and
-what comes next. Updated 2026-10-30. The plan in order: [Roadmap](Roadmap). Each repository's
+what comes next. Updated 2026-11-02. The plan in order: [Roadmap](Roadmap). Each repository's
 own status: [runtime](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/NATIVE_RENDERER.md#the-layers),
 [recompiler](https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/RECOMPILATION.md#milestones),
 [launcher](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/README.md#status).
 
 ## At a glance
 
-- **Released:** 0.9.3, on 2026-10-30: about a third faster on the Metal renderer (lossless
+- **Released:** 0.9.4, on 2026-11-02: The Hunter's Dream sign-in from the launcher, its connection
+  crash fixed and GPU-only textures kept ([notes](https://github.com/bloodborne-native/bloodborne-mac/blob/main/docs/releases/v0.9.4.md)). 0.9.3, on 2026-10-30: about a third faster on the Metal renderer (lossless
   texture compression), less processor time, and a recompiled library that survives updates and
   is updated in seconds to minutes instead of rebuilt ([notes](https://github.com/bloodborne-native/bloodborne-mac/blob/main/docs/releases/v0.9.3.md)). 0.9.0 brought the native Metal
   renderer, online play, the save editor and the recompiled code page ([notes](https://github.com/bloodborne-native/bloodborne-mac/blob/main/docs/releases/v0.9.0.md)).
@@ -20,9 +21,7 @@ own status: [runtime](https://github.com/bloodborne-native/bloodborne-runtime/bl
 - **Now:** the native renderer (the maintainer's focus from 2026-10-29): the draw-state work, draws taken from
   the engine's draw state instead of the PS4 user data (a developer switch today), then the game's
   shaders built ahead of time, converted for each platform. The Metal renderer (the Metal backend) is accepted (2026-10-29).
-- **Memory for smaller Macs:** a 16 GB M1 Pro ran out of memory in the Forbidden Woods with the
-  MoltenVK renderer ([#8](https://github.com/bloodborne-native/bloodborne-mac/issues/8), closed:
-  the default Metal renderer does not run out there). The game's peak footprint
+- **Memory for smaller Macs:** the game's peak footprint
   in Iosefka's Clinic is down from 7.8 GB to 5.7 GB on main (the recompiled library no longer keeps
   the whole game decoded); next, the iPhone's compact memory layout as a Mac mode, toward 8 GB Macs.
 - **The recompiler's CPU work:** calls left to the translator down from 69,600 a second to 9,400;
@@ -41,6 +40,7 @@ runs on macOS, Windows and Linux; game integration exists on macOS and on iOS.
 
 | Version | Highlights |
 |---|---|
+| 0.9.4 | The Hunter's Dream sign-in from the launcher; its connection crash fixed; GPU-only textures kept |
 | 0.9.3 | About a third faster on the Metal renderer (lossless texture compression, MojahedAbushawish's work for bloodborne_mac_port); the frame-preparation threads on the fast cores; the recompiled library kept across updates and updated in place; the hooked functions compiled too; a damaged pipeline cache recovered from |
 | 0.9.2 | The recompiled-code build fixed (it starts, survives leaving the page, counts as it compiles, Cancel stops it all); cloth at high frame rates and the play time (bbport 0.7); the `0x2169edc` crash guarded (bbport 0.7); about 2 GB less memory and fewer translator calls with the recompiled code |
 | 0.9.1 | The shader cache no longer reuses a shader's slot, which drew walls and scenery black after long play; caches are rebuilt once; the draw-preparation threads about 10% less busy |
@@ -59,7 +59,7 @@ ported by hand (the runtime's [Upstream](https://github.com/bloodborne-native/bl
 
 ## On main
 
-Main is 0.9.3, plus:
+Main is 0.9.4, plus:
 
 - **The executable and the patches prepared in C** (runtime `src/runtime_prepare.c`,
   `src/runtime_patches.c`): the game builds them at start, without Python; `bb-patches` checks the
@@ -68,9 +68,6 @@ Main is 0.9.3, plus:
   in the menu's colours (design after ducvd89/Bloodborne-Android); `BB_TOUCH_CONTROLS`, and on the
   iPhone the launcher's Controls page, turns them off or on.
 - **Aspect ratio Auto** with the screen's own ratio at the usual heights.
-- **The Hunter's Dream:** sign-in with Discord in the launcher (SEKY443, launcher PR #5); its
-  callbacks run through bbcpu (runtime PR #9).
-- **Textures only the GPU holds are never evicted** for memory: they were drawn dark.
 - **The iPhone work** (above), from the same runtime and launcher.
 
 ## Areas
@@ -84,8 +81,8 @@ Main is 0.9.3, plus:
 
 ## Open issues
 
-- **Known bugs:** blood on already killed enemies can look pale after a save reload; the camera
-  after a cutscene sometimes starts in front of the character. Causes not isolated.
+- **Known bug:** blood on already killed enemies can look pale after a save reload. Cause not
+  isolated.
 - **The GXRenderThread crash** at `0x2169edc`
   ([#7](https://github.com/bloodborne-native/bloodborne-mac/issues/7)): guarded on main, kept open
   until a long session passes without it.
