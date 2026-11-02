@@ -16,6 +16,20 @@
 - [Status](Status)
 - [Roadmap](Roadmap)
 
+**The PS4 layers**
+
+- [PS4 layers](PS4-layers)
+- [Layer game code](Layer-game-code)
+- [Layer C and file libraries](Layer-C-and-file-libraries)
+- [Layer system](Layer-system)
+- [Layer graphics API](Layer-graphics-API)
+- [Layer GPU commands](Layer-GPU-commands)
+- [Layer user data](Layer-user-data)
+- [Layer shaders](Layer-shaders)
+- [Layer textures and memory](Layer-textures-and-memory)
+- [Layer memory ordering](Layer-memory-ordering)
+- [Layer executable](Layer-executable)
+
 **Developing**
 
 - [Architecture](Architecture)
