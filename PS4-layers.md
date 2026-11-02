@@ -6,7 +6,7 @@ what is left. The percentages are in the [roadmap](Roadmap#the-ps4-layers).
 - [The game's code](Layer-game-code)
 - [The PS4's C and file libraries](Layer-C-and-file-libraries)
 - [The PS4's system](Layer-system)
-- [The graphics API](Layer-graphics-API)
+- [The renderer](Layer-renderer)
 - [PS4 GPU commands](Layer-GPU-commands)
 - [PS4 user data](Layer-user-data)
 - [Shaders compiled during play](Layer-shaders)

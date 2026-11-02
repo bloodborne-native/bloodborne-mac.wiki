@@ -22,7 +22,7 @@
 - [Layer game code](Layer-game-code)
 - [Layer C and file libraries](Layer-C-and-file-libraries)
 - [Layer system](Layer-system)
-- [Layer graphics API](Layer-graphics-API)
+- [Layer renderer](Layer-renderer)
 - [Layer GPU commands](Layer-GPU-commands)
 - [Layer user data](Layer-user-data)
 - [Layer shaders](Layer-shaders)
